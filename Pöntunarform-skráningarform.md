@@ -1,0 +1,9 @@
+-nafn barns
+-símanr. barns
+-nafn forráðamans
+-heimilisfang
+-póstnúmer
+-checkbox á hvaða námskeið barnið átklar á
+-símanr. forráðamans
+-email
+-greiðsluupplýsingar
