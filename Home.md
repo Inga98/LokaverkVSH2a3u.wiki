@@ -1,0 +1,1 @@
+Innihald síðunnar: Við ætlum að gera síðu um æfingabúðir, það er hægt að velja um nokkurskonar æfingabúðir, karate, fótbolta, fimleika eða handbolta
