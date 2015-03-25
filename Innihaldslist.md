@@ -1,0 +1,1 @@
+það sem á að vera á síðunni er upplýsingarum um hvert og eitt námskeið, s.s verd, uppákomur, dagskrá, tímasetning, aldurshópur; Þar á að vera skráningarform þar er hægt að velja um hvaða námskeið barnið ætlar á og svo allar upplýsingar um barnið.  
